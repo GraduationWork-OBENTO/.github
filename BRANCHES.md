@@ -54,9 +54,9 @@
 | base-02 | `feature/base-02-flutter-app` | Flutterの土台（起動・画面遷移・テーマ・通信） | — | — | `frontend/lib/app`、`frontend/lib/core` | base-01 | Must | |
 | base-03 | `feature/base-03-fastapi-app` | FastAPIの土台（設定・DB接続・共通エラー） | — | — | `backend/app/core`、`backend/app/main.py` | base-01 | Must | |
 | db-01 | `feature/db-01-initial-schema` | 最初のテーブル作成（Alembic） | — | — | `backend/alembic` | base-03、DB設計の確定 | Must | |
+| base-04 | `feature/base-04-aws-deploy` | AWS環境・Web配信 | — | — | `infra/`、`compose.prod.yaml` | base-02、base-03 | Must | |
 | db-02 | `feature/db-02-seed-categories` | 科目マスタを Alembic で投入 | — | — | `backend/alembic`、`backend/app/seeds` | db-01 | Must | |
 | db-03 | `feature/db-03-demo-seeder` | 開発用デモ Seeder 拡充（obento_sample 向け） | — | — | `backend/app/seeds` | db-02 | Should | |
-| base-04 | `feature/base-04-aws-deploy` | AWS環境・Web配信 | — | — | `infra/`、`compose.prod.yaml` | base-02、base-03 | Must | |
 
 ### 共通（CMN）
 
@@ -202,3 +202,4 @@
 |---|---|
 | 2026-11-06 | 初版（基本設計書 第4版の機能一覧から作成。グループ廃止を反映） |
 | 2026-11-10 | 基本設計書 第6版に合わせて更新。第6版で作らない作業（cmn-03・04、auth-03、acc-03、ai-05・07、note-05、sns-06、adm-04、ext-01・02）を対象外にした。cmn-05・06、ai-08、note-08、adm-05 を追加。img-05 を Must、adm-03 を利用者管理（Should）にし、ai-01・03・04・06、note-01・07、img-03 の内容を直した |
+| 2026-12-01 | BRANCHES.mdのdb-02,03追加 |
