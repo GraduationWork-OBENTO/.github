@@ -54,6 +54,8 @@
 | base-02 | `feature/base-02-flutter-app` | Flutterの土台（起動・画面遷移・テーマ・通信） | — | — | `frontend/lib/app`、`frontend/lib/core` | base-01 | Must | |
 | base-03 | `feature/base-03-fastapi-app` | FastAPIの土台（設定・DB接続・共通エラー） | — | — | `backend/app/core`、`backend/app/main.py` | base-01 | Must | |
 | db-01 | `feature/db-01-initial-schema` | 最初のテーブル作成（Alembic） | — | — | `backend/alembic` | base-03、DB設計の確定 | Must | |
+| db-02 | `feature/db-02-seed-categories` | 科目マスタを Alembic で投入 | — | — | `backend/alembic`、`backend/app/seeds` | db-01 | Must | |
+| db-03 | `feature/db-03-demo-seeder` | 開発用デモ Seeder 拡充（obento_sample 向け） | — | — | `backend/app/seeds` | db-02 | Should | |
 | base-04 | `feature/base-04-aws-deploy` | AWS環境・Web配信 | — | — | `infra/`、`compose.prod.yaml` | base-02、base-03 | Must | |
 
 ### 共通（CMN）
